@@ -61,9 +61,8 @@ __all__ = ["LinkedListStack", "PythonListStack"]
 class PythonListStack:
     """An implementation of the Stack ADT, using Python lists.
 
-    Besides the ADT's operations, this class provides two convenience operations:
-    - create a non-empty stack from a given sequence
-    - convert a stack to a string, to see its members listed from bottom to top.
+    Besides the ADT's operations, this class allows to
+    convert a stack to a string, to see its members listed from bottom to top.
 
     >>> from paddles import PythonListStack
     >>> stack = PythonListStack()
@@ -78,7 +77,7 @@ class PythonListStack:
     >>> stack.top()                     # return but don't remove the top member
     'b'
     >>> stack.push("C")                 # add a new member on top
-    >>> print(stack)                    # str(stack) also possible
+    >>> print(stack)
     PythonListStack(['a', 'b', 'C'])
     """
 
