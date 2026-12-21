@@ -1,4 +1,5 @@
 `paddles` is a pedagogical algorithms and data structures library that aims to
+
 - be thoroughly tested and documented
 - be easy to install, use and understand
 - adhere to good Python coding practices.
@@ -7,6 +8,7 @@
 stacks, queues, deques, bags and several sorting algorithms.
 
 ## Usage
+
 To use `paddles`, follow these steps:
 
 1. Open a terminal and enter `python -V` to get your Python's version.

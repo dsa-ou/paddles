@@ -1,6 +1,8 @@
 # Contributing
+
 This document explains how the library is developed,
 in case you want to contribute code or documentation. To contribute, you need:
+
 - an IDE, e.g. Visual Studio Code or PyCharm
 - a [GitHub account](https://docs.github.com/en/get-started/quickstart/creating-an-account-on-github)
   (we recommend using your academic email, to get education benefits)
@@ -15,10 +17,12 @@ You may wish to first read the more detailed and beginner-friendly
 as much of it also applies to `paddles`.
 
 ## Development environment
+
 We use Python 3.10 and the [uv](https://docs.astral.sh/uv/) packaging and dependency manager.
 We use an older Python version for development to make sure `paddles` works with it.
 
 To set up the development environment:
+
 1. if you don't have Python 3.10, [install it](https://www.python.org/downloads/release/python-31011/)
 2. if you don't have `uv`, [install it](https://docs.astral.sh/uv/getting-started/installation/)
 3. [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo)
@@ -41,6 +45,7 @@ Our development environment includes hooks that test, check and format your code
 generate the documentation before you commit your changes to the repository.
 
 ## Structure
+
 The project folder contains the following files and subfolders, among others:
 
 - `README.md`: an introduction to the project, in Markdown format
@@ -57,6 +62,7 @@ The documentation is generated from the docstrings in the code, so do *not*
 edit the `docs/` files directly.
 
 ## Language
+
 To ease understanding, the library code (in folder `paddles/`) only uses
 the Python subset taught in our algorithms and data structures course,
 and a few extra constructs. They are all defined in file `paddles.json`.
@@ -78,6 +84,7 @@ There are no test functions for inspector methods: they are indirectly tested by
 using them for closed-box (black-box) testing of the modifiers.
 
 Each test file contains, in this order:
+
 1. helper functions
 2. test data
 3. tests for creator methods
@@ -122,10 +129,12 @@ which violates the rule that function names and arguments should be in lowercase
 Finally, enter `uv run ruff format` to format the code.
 
 ## Type checking
+
 We type check the code with [ty](https://docs.astral.sh/ty/).
 Enter `uv run ty check` to type check all code.
 
 ## Documenting
+
 We use [pdoc](https://pdoc.dev) to generate the documentation from the docstrings.
 
 To check the documents during development, enter `uv run pdoc paddles &`
@@ -133,12 +142,14 @@ to open a live site with the documentation. Any changes to the docstrings of
 the library files are immediately reflected in the site, upon saving the files.
 
 ## Committing
+
 If you installed the pre-commit hooks when setting up the development environment,
 then every time you commit your code, these steps are done automatically:
+
 1. check the Python subset used by the code with `allowed`
 2. test the code with `pytest`
 3. type check the code with `ty`
-4. check (but _don't_ fix) the code with `ruff`
+4. check (but *don't* fix) the code with `ruff`
 5. format the code with `ruff`
 6. generate the documentation with `pdoc`.
 
