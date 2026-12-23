@@ -16,7 +16,7 @@ These changes are in the GitHub repository but not on [PyPI](https://pypi.org/pr
 
 <!-- Nothing yet. -->
 ### Added
-- Add Grade 0 with procedural implementations of stack, queue, deque
+- Add Grade 0 with procedural implementations of stack, queue, deque, and set
 
 ### Changed
 - Indicate only worst-case complexity, with Big-Oh
