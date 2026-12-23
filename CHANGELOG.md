@@ -15,6 +15,9 @@ the major version is zero: [anything may change](https://semver.org/#spec-item-4
 These changes are in the GitHub repository but not on [PyPI](https://pypi.org/project/paddles).
 
 <!-- Nothing yet. -->
+### Added
+- Add Grade 0 with procedural implementations of stack
+
 ### Changed
 - Indicate only worst-case complexity, with Big-Oh
 
