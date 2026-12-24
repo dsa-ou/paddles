@@ -47,3 +47,52 @@ def remove(a_set, item):
         if a_set[index] == item:
             a_set.pop(index)
             return
+
+
+def union(set1, set2):
+    """Return a new set containing members of both sets."""
+    result = create()
+    for member in set1:
+        add(result, member)
+    for member in set2:
+        add(result, member)
+    return result
+
+
+def intersection(set1, set2):
+    """Return a new set containing members present in both sets."""
+    result = create()
+    for member in set1:
+        if has(set2, member):
+            add(result, member)
+    return result
+
+
+def difference(set1, set2):
+    """Return a new set with the members of `set1` not in `set2`."""
+    result = create()
+    for member in set1:
+        if not has(set2, member):
+            add(result, member)
+    return result
+
+
+def is_subset(set1, set2):
+    """Check if every member of `set1` is in `set2`."""
+    for member in set1:
+        if not has(set2, member):
+            return False
+    return True
+
+
+def is_equal(set1, set2):
+    """Check if both sets have the same members."""
+    return size(set1) == size(set2) and is_subset(set1, set2)
+
+
+def is_disjoint(set1, set2):
+    """Check if the sets have no members in common."""
+    for member in set1:
+        if has(set2, member):
+            return False
+    return True
